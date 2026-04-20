@@ -1,0 +1,30 @@
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 20px;
+}
+
+.avatar {
+    width: 150px;
+
+}
+
+.business-card {
+    width: 400px;
+    margin:0 auto;
+    padding: 20px;
+    display: flex;
+    padding: 20px;
+    justify-content: space-around;
+    text-align: center;
+    background-color: #707381;
+    border-bottom: #DD5F6E 6px solid;
+    color:whitesmoke;
+}
+
+.italic{
+    font-style: italic;
+}
+
+.bule-dotted{
+    border: 1px dotted blue;
+}
